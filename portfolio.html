@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sahana Kini — Portfolio</title>
+  <meta name="description" content="Portfolio of Sahana Kini - Information Science & Engineering student." />
+  <style>
+    :root{--accent:#2563eb;--muted:#6b7280;--bg:#0f172a;--card:#0b1220;--glass:rgba(255,255,255,0.04);--radius:14px}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071029 0%, #071827 100%)}
+    .container{max-width:1100px;margin:40px auto;padding:28px}
+
+    header{display:flex;align-items:center;gap:20px}
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      padding: 4px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    }
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      border-radius: 16px;
+      object-fit: cover;
+      display:block;
+    }
+
+    h1{margin:0;font-size:28px}
+    .subtitle{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:320px 1fr;gap:24px;margin-top:28px}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .section-title{font-weight:600;margin-bottom:10px}
+    .contact-item{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:14px}
+
+    ul.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+    ul.skills li{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:#dbeafe}
+
+    .projects .project{border-radius:10px;padding:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));margin-bottom:12px}
+    .project h4{margin:0 0 6px 0}
+    .meta{color:var(--muted);font-size:13px}
+
+    .education .edu-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.02)}
+
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.container{margin:18px;padding:16px}.avatar{width:96px;height:96px}}
+
+    /* contact form */
+    form{display:grid;gap:10px}
+    input,textarea,button{border:0;outline:none;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);color:inherit}
+    textarea{min-height:100px;resize:vertical}
+    button{background:var(--accent);color:white;font-weight:600;cursor:pointer}
+
+    /* little utilities */
+    .tag{font-size:12px;background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:999px}
+    a.link{color:var(--accent);text-decoration:none}
+
+    /* small animations */
+    .project{transition:transform .25s ease, box-shadow .25s ease}
+    .project:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(2,6,23,0.6)}
+
+    /* list styling inside project */
+    .project ul {margin:8px 0 0 18px;color:var(--muted);line-height:1.45}
+    .project ul li {margin-bottom:4px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">
+        <img src="images/Profile.jpeg" alt="Sahana Kini" />
+      </div>
+      <div>
+        <h1>Sahana Kini</h1>
+        <div class="subtitle">Information Science & Engineering</div>
+        <div style="margin-top:8px;display:flex;gap:10px;align-items:center">
+          <span class="tag">CGPA: 8.98</span>
+          
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Left column -->
+      <aside class="card">
+        <div class="section">
+          <div class="section-title">Contact</div>
+          <div class="contact-item">📍 Mangalore</div>
+          <div class="contact-item">📞 +91 9036563883</div>
+          <div class="contact-item">✉️ <a class="link" href="mailto:kinisahana7@gmail.com">kinisahana7@gmail.com</a></div>
+          <div style="margin-top:8px"><a class="link" href="https://github.com/SahanaKini" target="_blank">github.com/SahanaKini</a></div>
+          <div style="margin-top:6px"><a class="link" href="https://linkedin.com/in/sahana-kini" target="_blank">linkedin.com/in/sahana-kini</a></div>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+        <div class="section">
+          <div class="section-title">Skills</div>
+          <ul class="skills">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Python</li><li>MySQL</li><li>Git</li>
+          </ul>
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+        <div class="section">
+          <div class="section-title">Certifications</div>
+          <div class="meta">Foundations of AI Internship — Microsoft Initiative</div>
+          <div class="meta">HTML & CSS in depth — Coursera</div>
+          <div class="meta">C & Java training — Spoken Tutorial</div>
+        </div>
+      </aside>
+
+      <!-- Right column -->
+      <main>
+        <div class="card">
+          <div class="section-title">About</div>
+          <p style="color:var(--muted);margin-top:6px">Passionate about applying technical knowledge to solve practical problems and contribute to meaningful projects. Currently pursuing B.E. in Information Science and Engineering (CGPA: 8.98).</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Projects</div>
+          <div class="projects">
+            <div class="project">
+              <h4>Link2Math — Snip & Edit Math</h4>
+              <div class="meta">Technologies: HTML, CSS, Java, Python, Flask, PyTesseract, OpenCV, MySQL</div>
+              <ul>
+                <li>Upload or snip math equations from images using a simple UI.</li>
+                <li>Process images with OCR to detect handwritten and printed math.</li>
+                <li>Convert detected equations into editable LaTeX output.</li>
+                <li>Allow export to Word for easy editing and sharing.</li>
+                <li>Helps students and educators avoid manual typing of complex formulas.</li>
+              </ul>
+            </div>
+
+            <div class="project">
+              <h4>Parkinson’s Detection — Handwriting & Voice</h4>
+              <div class="meta">Technologies: HTML, CSS, Java, TensorFlow, Keras, Librosa, Streamlit, OpenCV</div>
+              <ul>
+                <li>Accept handwriting images and voice recordings through the UI.</li>
+                <li>Analyze handwriting images with a CNN to detect motor irregularities.</li>
+                <li>Extract voice features (jitter, shimmer, HNR) for audio analysis.</li>
+                <li>Combine both modalities to provide a risk indication.</li>
+                <li>Provides an easy demo interface for research and early screening.</li>
+              </ul>
+            </div>
+
+            <div class="project">
+              <h4>RoadRescue — Assistance Platform</h4>
+              <div class="meta">Technologies: HTML, CSS, Java, JavaScript, MySQL</div>
+              <ul>
+                <li>Users can request fuel delivery, towing, or mechanical help via the site.</li>
+                <li>Separate dashboards for users and service-stations to manage requests.</li>
+                <li>Service providers accept/reject requests and update status in real time.</li>
+                <li>Tracks request history and current status for transparency.</li>
+                <li>Aims to streamline emergency vehicle assistance and provider coordination.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Education</div>
+          <div class="education">
+            <div class="edu-item"><div><strong>B.E. Information Science & Engineering</strong><div class="meta">Canara Engineering College, Mangalore — CGPA: 8.98</div></div><div class="meta">2022 - Present</div></div>
+            <div class="edu-item"><div><strong>Pre-University</strong><div class="meta">SVPU College, Kundapura — 87.5%</div></div><div class="meta">2020 - 2022</div></div>
+            <div class="edu-item"><div><strong>Secondary Education</strong><div class="meta">Sri Venkataramana English Medium School — 96%</div></div><div class="meta">2019 - 2020</div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title">Internship</div>
+          <p class="meta" style="margin-top:8px">Entertainment Technologists — Data Intern (2025–Ongoing)</p>
+          <ul style="color:var(--muted);margin-top:8px;line-height:1.45">
+            <li>Cleaned and preprocessed raw datasets to make them analysis-ready.</li>
+            <li>Performed exploratory data analysis to uncover trends and anomalies.</li>
+            <li>Built simple predictive models to support internal decisions.</li>
+            <li>Designed dashboards and visual reports for non-technical stakeholders.</li>
+            <li>Technologies: HTML, CSS, Java, Python, Pandas, NumPy, Power BI.</li>
+          </ul>
+        </div>
+
+        
+
+      </main>
+    </div>
+
+ 
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const msg=document.getElementById('message').value.trim();
+      const status=document.getElementById('status');
+      if(!name||!email||!msg){status.textContent='Please fill all fields.';return false}
+      // This is a demo form — replace with your backend webhook or email service.
+      status.textContent='Thanks '+name+" — message ready to be sent (demo).";
+      document.getElementById('contactForm').reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
